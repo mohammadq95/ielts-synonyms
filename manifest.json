@@ -1,0 +1,33 @@
+{
+  "name": "واژه‌نامه هم‌معنی‌های آیلتس آکادمیک",
+  "short_name": "IELTS Synonyms",
+  "description": "۱۸۳ گروه، ۱۱۰۰ واژه هم‌معنی از سطح A1 تا C2 برای آیلتس آکادمیک — تلفظ، هم‌خانواده، کاربرد و مثال",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6F3EA",
+  "theme_color": "#25314A",
+  "dir": "rtl",
+  "lang": "fa",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
